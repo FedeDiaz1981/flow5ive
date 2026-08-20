@@ -1,0 +1,12 @@
+{
+  "name": "flow5ive-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FLOW5IVE sitio estatico con formulario de consultas",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}
